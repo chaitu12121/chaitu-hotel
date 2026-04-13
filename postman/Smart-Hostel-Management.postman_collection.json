@@ -1,0 +1,181 @@
+{
+  "info": {
+    "_postman_id": "f0c5425f-0c67-4d8d-b7e2-1de42eea0e6b",
+    "name": "Smart Hostel Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@hostel.com\",\n  \"password\": \"Admin@123\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/login",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "login"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Dashboard",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/dashboard",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "dashboard"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Add Student",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Aarav Mehta\",\n  \"email\": \"aarav@example.com\",\n  \"phone\": \"9876543210\",\n  \"course\": \"B.Tech CSE\",\n  \"year\": 2\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/addStudent",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "addStudent"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Add Room",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"room_number\": \"A-101\",\n  \"capacity\": 3,\n  \"type\": \"AC\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/addRoom",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "addRoom"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Allocate Room",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"student_id\": \"<student-id>\",\n  \"room_id\": \"<room-id>\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/allocateRoom",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "allocateRoom"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Add Fee",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"student_id\": \"<student-id>\",\n  \"amount\": 6500,\n  \"due_date\": \"2026-04-10\",\n  \"status\": \"paid\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/addFee",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "addFee"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "token",
+      "value": ""
+    }
+  ]
+}

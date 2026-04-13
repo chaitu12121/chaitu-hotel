@@ -1,0 +1,30 @@
+{
+  "configurations": [
+    {
+      "name": "HostelBackend-x64",
+      "includePath": [
+        "${workspaceFolder}",
+        "C:/Users/cpck1/Downloads/CHAITU/tools/vcpkg/installed/x64-windows/include"
+      ],
+      "defines": [
+        "_DEBUG",
+        "UNICODE",
+        "_UNICODE",
+        "NOMINMAX",
+        "WIN32_LEAN_AND_MEAN"
+      ],
+      "compilerPath": "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "windows-msvc-x64",
+      "browse": {
+        "path": [
+          "${workspaceFolder}",
+          "C:/Users/cpck1/Downloads/CHAITU/tools/vcpkg/installed/x64-windows/include"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}

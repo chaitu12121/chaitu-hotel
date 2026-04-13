@@ -1,0 +1,8 @@
+-std=c++17
+-I.
+-I./services
+-IC:/Users/cpck1/Downloads/CHAITU/tools/vcpkg/installed/x64-windows/include
+-DNOMINMAX
+-DWIN32_LEAN_AND_MEAN
+-DUNICODE
+-D_UNICODE
